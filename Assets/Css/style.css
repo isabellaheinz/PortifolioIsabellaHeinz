@@ -1,0 +1,56 @@
+* {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.ajusteScroll {
+    scroll-margin-top: 90px;
+}
+
+:root {
+  --bs-primary: #e58b77;
+  --bs-primary-rgb: 229, 139, 119;
+}
+
+.btn-primary {
+  --bs-btn-bg: #e58b77;
+  --bs-btn-border-color: #e58b77;
+  --bs-btn-hover-bg: #ffbea9;
+  --bs-btn-hover-border-color: #ffbea9;
+  --bs-btn-active-bg: #e58b77;
+  --bs-btn-active-border-color: #e58b77;
+  --bs-btn-disabled-bg: #e58b77;
+  --bs-btn-disabled-border-color:#e58b77;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #e58b77;
+  --bs-btn-border-color: #e58b77;
+  --bs-btn-hover-bg: #e58b77;
+  --bs-btn-hover-border-color: #e58b77;
+  --bs-btn-active-bg: #e58b77;
+  --bs-btn-active-border-color: #e58b77;
+}
+
+.text-info {
+  color: #e58b77 !important;
+}
+
+.progress-bar {
+  background-color: #ffbea9;
+}
+
+.alturaCarrossel {
+    
+    object-fit: cover;
+  
+}
+
+.efeito {
+  transition: all 0.3s;
+}
+.efeitohover:hover {
+  transform: translateY(-5px);
+}
